@@ -1,0 +1,78 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "redirects": [
+  {
+   "source": "/d/core",
+   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.11.0/DashCore-1.11.0-arm32.apk",
+   "permanent": false
+  },
+  {
+   "source": "/d/core64",
+   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.11.0/DashCore-1.11.0-arm64.apk",
+   "permanent": false
+  },
+  {
+   "source": "/d/mix",
+   "destination": "https://github.com/FRITO-SALAMI/DashMix/releases/download/v1.2.0/DashMix-1.2.0-arm32.apk",
+   "permanent": false
+  },
+  {
+   "source": "/d/mix64",
+   "destination": "https://github.com/FRITO-SALAMI/DashMix/releases/download/v1.2.0/DashMix-1.2.0-arm64.apk",
+   "permanent": false
+  },
+  {
+   "source": "/d/prime",
+   "destination": "https://github.com/FRITO-SALAMI/dashprime-downloads/releases/download/v0.3.0/DashPrime-0.3.0-Android32-64.apk",
+   "permanent": false
+  },
+  {
+   "source": "/d/prime64",
+   "destination": "https://github.com/FRITO-SALAMI/dashprime-downloads/releases/download/v0.3.0/DashPrime-0.3.0-Android32-64.apk",
+   "permanent": false
+  },
+  {
+   "source": "/d/link",
+   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.11.0/DashLink-1.1.0.apk",
+   "permanent": false
+  },
+  {
+   "source": "/d/link64",
+   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.11.0/DashLink-1.1.0.apk",
+   "permanent": false
+  }
+ ],
+ "headers": [
+  {
+   "source": "/",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=0, must-revalidate"
+    }
+   ]
+  },
+  {
+   "source": "/release.json",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=0, must-revalidate"
+    }
+   ]
+  },
+  {
+   "source": "/d/:path*",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-store"
+    }
+   ]
+  }
+ ],
+ "outputDirectory": "sitio",
+ "buildCommand": "curl -fsSL https://codeload.github.com/FRITO-SALAMI/DashCore/tar.gz/refs/heads/main | tar xz && rm -rf sitio && mv DashCore-main/docs sitio",
+ "installCommand": "",
+ "framework": null
+}
