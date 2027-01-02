@@ -3,12 +3,12 @@
  "redirects": [
   {
    "source": "/d/core",
-   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.12.17/DashCore-1.12.17-arm32.apk",
+   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.12.18/DashCore-1.12.18-arm32.apk",
    "permanent": false
   },
   {
    "source": "/d/core64",
-   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.12.17/DashCore-1.12.17-arm64.apk",
+   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.12.18/DashCore-1.12.18-arm64.apk",
    "permanent": false
   },
   {
@@ -33,12 +33,12 @@
   },
   {
    "source": "/d/link",
-   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.12.17/DashCore-Link-1.5.3.apk",
+   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.12.18/DashCore-Link-1.5.3.apk",
    "permanent": false
   },
   {
    "source": "/d/link64",
-   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.12.17/DashCore-Link-1.5.3.apk",
+   "destination": "https://github.com/FRITO-SALAMI/DashCore/releases/download/v1.12.18/DashCore-Link-1.5.3.apk",
    "permanent": false
   }
  ],
